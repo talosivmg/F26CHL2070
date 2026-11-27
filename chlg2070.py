@@ -49,7 +49,7 @@ class Item:
         first._prev = newItem
         return newItem
 
-    def InsertAfter(self, obj):
+    def insertAfter(self, obj):
         newItem = Item(obj)
         if self._next != None:
             newItem._prev = self
